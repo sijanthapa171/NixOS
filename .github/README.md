@@ -21,33 +21,16 @@
 
 ## Hosts
 
-|     | Hostname   | Board             | CPU                | RAM   | GPU                       | Purpose                                                                          |
-| --- | ---------- | ----------------- | ------------------ | ----- | ------------------------- | -------------------------------------------------------------------------------- |
-| 🖥️  | `vega`   | Gigabyte Z890M    |  Intel i9-13900F    | 32GB 6000MHz | RTX 4070 OC | Running Windows Subsystem for Linux             |
-| 💻  | `Default`   | Asus Zephyrus G15    |  Ryzen 9 5900HS    | 16GB | RTX 3060 | Used for productivity.                                         |
-
-
-## ✨ Features
-
-🖥️ **4 Desktop Environments** — Hyprland · GNOME · KDE Plasma 6 · i3
-
-🎨 **3 Stunning Themes** — Catppuccin · Dracula · Rosé Pine
-
-🧰 **43 Dev Shell Templates** — Instant, reproducible environments for nearly every language
-
-🔧 **One-Variable Config** — Switch your desktop, editor, terminal, browser, GPU driver, and more from a single `variables.nix`
-
-📦 **Multi-Host Support** — Manage unlimited machines from one flake
-
-🚀 **One-Command Install** — Automated `install.sh` handles everything from a fresh ISO to a running system
-
-🔁 **Instant Rollbacks** — Roll back any generation with a single command
-
-🎮 **Gaming Ready** — Steam, Lutris, MangoHud, Gamemode — toggle with one boolean
-
+|     | Hostname      | Board              | CPU               | RAM          | GPU         | Purpose                                                                 |
+| --- | ------------- | ------------------ | ----------------- | ------------ | ----------- | ----------------------------------------------------------------------- |
+| 🖥️  | `vega`        | Gigabyte Z890M     | Intel i9-13900F   | 32GB 6000MHz | RTX 4070 OC | Windows Subsystem for Linux (WSL2) — headless dev environment           |
+| 💻  | `Default`     | Asus Zephyrus G15  | Ryzen 9 5900HS    | 16GB         | RTX 3060    | Daily driver laptop — Hyprland desktop, productivity & general use      |
+| 🖥️  | `dev`         | —                  | —                 | —            | NVIDIA      | Full desktop with GNOME — development workstation with Flatpak & DLNA   |
+| 🖩  | `server`      | —                  | —                 | —            | —           | Headless web server — nginx, PostgreSQL 16, Redis, Docker (fullstack)   |
+| 🎮  | `minecraft`   | —                  | —                 | —            | —           | Headless game server — Minecraft 1.21 (Fabric) with daily world backups |
 ---
 
-## 🧩 What's Inside
+## What's Inside
 
 | Category | Options |
 | :--- | :--- |
@@ -66,7 +49,7 @@
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 > [!NOTE]
 > Works on both a running NixOS system and the NixOS live installer (minimal ISO recommended).
@@ -90,7 +73,7 @@ The installer will:
 ---
 
 
-## ⌨️ Key Bindings
+## Key Bindings
 
 Press `Super + ?` or `Super + Ctrl + K` to view all keybindings.
 
