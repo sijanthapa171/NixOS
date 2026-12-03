@@ -21,6 +21,8 @@
     python3
     dotnet-sdk
     deckcraft
+    wine 
+    jetbrains-toolbox
 
     # All-in-one front-end for emulators 
     (retroarch.withCores (cores: with cores; [
