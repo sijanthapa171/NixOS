@@ -23,6 +23,7 @@
     deckcraft
     wine 
     jetbrains-toolbox
+    requestly
 
     # All-in-one front-end for emulators 
     (retroarch.withCores (cores: with cores; [
