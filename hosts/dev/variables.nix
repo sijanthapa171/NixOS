@@ -15,7 +15,7 @@
   terminal = "kitty"; # kitty, alacritty, wezterm
   editor = "nixvim"; # nixvim, vscode
   browser = "firefox"; # zen-beta, firefox, floorp
-  fileManager = "thunar"; # yazi, lf, thunar
+  fileManager = "thunar"; # luciole, yazi, lf, thunar
   shell = "zsh"; # zsh, bash
   games = "false"; # Enable/Disable gaming module
 

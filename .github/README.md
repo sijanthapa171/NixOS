@@ -39,7 +39,7 @@
 | **Terminal** | Kitty, Alacritty |
 | **Editor** | Nixvim, VS Code, Helix, Doom Emacs, NvChad, Neovim |
 | **Browser** | Firefox, Zen, Floorp |
-| **File Manager** | Yazi, lf, Thunar |
+| **File Manager** | Luciole, Yazi, lf, Thunar |
 | **Shell** | Zsh (w/ Starship), Bash |
 | **Media** | Spicetify, Discord, MPV, OBS Studio, Thunderbird |
 | **GPU Drivers** | NVIDIA, AMD, Intel |
